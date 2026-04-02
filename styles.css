@@ -1,0 +1,12 @@
+canvas {
+    border: 1px black solid;
+}
+body {
+    cursor: crosshair;
+}
+#reset {
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-right: 10px;
+    float: left;
+}
